@@ -5,9 +5,11 @@ avec le précédent (rapport large, homonymes acceptés), chrono de 10s, perte s
 répété/hésitation, gage au perdant. Règles complètes, périmètre et décisions validées avec
 l'utilisateur : [docs/superpowers/specs/2026-07-17-medejo-roadmap.md](docs/superpowers/specs/2026-07-17-medejo-roadmap.md).
 
-Statut : phase de conception uniquement, aucun code écrit. Spec de la première phase (jeu local,
-texte + vocal, ML dès la V1) prête à être planifiée puis implémentée :
-[docs/superpowers/specs/2026-07-17-medejo-phase1-local-mvp-design.md](docs/superpowers/specs/2026-07-17-medejo-phase1-local-mvp-design.md).
+Statut : phase de conception terminée, aucun code écrit. Spec de la première phase (jeu local,
+texte + vocal, ML dès la V1) et ses plans d'implémentation sont prêts à être exécutés :
+[docs/superpowers/specs/2026-07-17-medejo-phase1-local-mvp-design.md](docs/superpowers/specs/2026-07-17-medejo-phase1-local-mvp-design.md),
+[docs/superpowers/plans/2026-07-17-medejo-ml-service.md](docs/superpowers/plans/2026-07-17-medejo-ml-service.md),
+[docs/superpowers/plans/2026-07-17-medejo-app-mvp.md](docs/superpowers/plans/2026-07-17-medejo-app-mvp.md).
 
 Contraintes non négociables à respecter dans toute implémentation future (voir roadmap pour le
 détail et le "pourquoi") :
@@ -20,6 +22,18 @@ détail et le "pourquoi") :
   haut), tout le reste retombe sur le vote humain déjà prévu dans les règles du jeu.
 - Toujours en ligne acceptable (pas d'exigence offline), mais tout appel réseau doit avoir un
   repli gracieux (ex. `ml-service` injoignable → vote humain direct, jamais de tour bloqué).
+
+### Design de l'app
+
+Pour toute décision de design UI/UX (écrans, composants, animations, transitions, polish) sur
+`app/`, utiliser les skills du plugin `.claude/plugins/emilkowalski-skills/` plutôt que de
+réinventer des conventions :
+- `emil-design-eng` — philosophie générale de polish UI et de décisions de composants.
+- `apple-design` — motion fluide et physique, gestes, sheets, restraint (pertinent car iOS est
+  une cible officielle).
+- `animation-vocabulary` — pour nommer un effet de motion précisément.
+- `find-animation-opportunities` / `improve-animations` / `review-animations` — pour auditer où
+  ajouter ou corriger des animations une fois les écrans du plan Phase 1 implémentés.
 
 ## graphify
 

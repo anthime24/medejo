@@ -1,0 +1,17 @@
+# Générés / caches — non versionnés
+graphify-out/
+node_modules/
+.expo/
+dist/
+build/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.env.local
+
+# iOS / Android (build artifacts, générés plus tard par Expo/EAS)
+ios/Pods/
+android/.gradle/
+*.log
